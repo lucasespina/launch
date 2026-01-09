@@ -186,21 +186,3 @@ h1 {
         /* Tiny label */
     }
 }
-
-@media (max-width: 380px) {
-    h1 {
-        font-size: 1.5rem;
-    }
-
-    .countdown-grid {
-        gap: 0.5rem;
-    }
-
-    .time-segment {
-        padding: 1rem 0.25rem;
-    }
-
-    .number {
-        font-size: 1.75rem;
-    }
-}
