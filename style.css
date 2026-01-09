@@ -150,14 +150,16 @@ h1 {
 /* Responsive */
 @media (max-width: 600px) {
     .glass-card {
-        padding: 2rem 0.5rem;
-        /* Reduced horizontal padding */
-        width: 100%;
+        padding: 2.5rem 1rem;
+        /* Increased padding */
+        width: 95%;
+        /* Wider card */
         margin: 0.5rem;
     }
 
     h1 {
-        font-size: 1.5rem;
+        font-size: 2rem;
+        /* Increased from 1.5rem to 2rem */
     }
 
     .subtitle {
